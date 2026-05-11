@@ -1,0 +1,47 @@
+{
+  "skill_name": "company-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "トヨタ自動車についてレポートを作成してください。",
+      "expected_output": "Web検索でトヨタに関する情報を収集し、レポート構成を提案してユーザーに確認後、HTML形式のレポートファイルを生成する。レポートには概要・財務・製品・経営陣・ニュース等のセクションが含まれる。",
+      "files": [],
+      "assertions": [
+        "Web検索が少なくとも4回以上実行されている",
+        "レポート構成案をユーザーに提示して確認を求めている",
+        "HTMLファイルが生成・保存されている",
+        "HTMLファイルをブラウザで開こうとしている",
+        "HTMLに複数のセクション（少なくとも4つ以上）が含まれている",
+        "財務データや数値情報が含まれている"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Can you research Anthropic and put together a company report? I want to understand their business model, key products, and recent news.",
+      "expected_output": "Searches web for Anthropic information across multiple angles, proposes a report structure in English, waits for confirmation, then generates a polished HTML report covering business model, products (Claude), funding, leadership, and recent news.",
+      "files": [],
+      "assertions": [
+        "Web search is performed at least 4 times",
+        "A report structure outline is proposed and user confirmation is requested",
+        "An HTML file is created and saved",
+        "The HTML file is opened in the browser",
+        "HTML includes sections on products/services and recent news",
+        "The report mentions Claude or AI products specifically"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "ソニーグループの会社調査をして、HTMLレポートにまとめてください。特に最近の事業転換やゲーム事業の状況が知りたいです。",
+      "expected_output": "ソニーのWeb調査を実施し、ゲーム事業（PlayStation）や最近の事業転換に焦点を当てた構成案を提示。確認後、ゲーム・エンタメ・半導体・金融など多角的な事業を含むHTMLレポートを生成する。",
+      "files": [],
+      "assertions": [
+        "Web検索が少なくとも4回以上実行されている",
+        "ゲーム事業（PlayStation等）に関する検索が含まれている",
+        "レポート構成案をユーザーに提示して確認を求めている",
+        "HTMLファイルが生成・保存されている",
+        "HTMLファイルをブラウザで開こうとしている",
+        "ゲーム事業や最近の動向についての内容がHTMLに含まれている"
+      ]
+    }
+  ]
+}

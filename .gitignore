@@ -1,0 +1,6 @@
+# ワークスペース（一時作業領域）
+*-workspace/
+
+# OS
+.DS_Store
+Thumbs.db
